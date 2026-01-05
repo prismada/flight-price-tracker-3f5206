@@ -1,0 +1,27 @@
+{
+  "name": "flight-price-tracker-3f5206",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Flight price tracker agent",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc && cp -r src/public dist/",
+    "start": "node dist/server.js",
+    "dev": "tsx src/server.ts",
+    "agent": "tsx src/workflow/agent.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.1.76",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0",
+    "uuid": "^11.0.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "@types/uuid": "^10.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

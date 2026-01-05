@@ -1,0 +1,8 @@
+{
+  "name": "Flight Price Tracker",
+  "tagline": "Monitor flight prices",
+  "example": "Track flights from SFO to NYC",
+  "buttonText": "Search",
+  "workingText": "Searching...",
+  "statusText": "Flight Price Tracker is working..."
+}
